@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Manuu500/Proyecto-FinalFP/main/public/imagenes/blob-modified.png"
+       alt="MUSEO ARTE PICTÓRICO"
+       width="350">
+</p>
+
 # 🖼️ MUSEO ARTE PICTÓRICO — Museum Management Web Application
 
 <p align="center">
